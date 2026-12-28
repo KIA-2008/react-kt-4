@@ -1,0 +1,76 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hed {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-left > img {
+    width: 26px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.header-left > div{
+    display: flex;
+    align-items: center;
+    width: 268px;
+    justify-content: space-between;
+    margin-left: 34px;
+}
+
+.header-left > div > a {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.header-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-right {
+    width: 310px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-right > img {
+    cursor: pointer;
+}
+
+.btn-hed {
+    width: 76px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.divv { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.divv > img{
+    cursor: pointer;
+}

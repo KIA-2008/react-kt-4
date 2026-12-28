@@ -1,0 +1,60 @@
+const products = [
+  {
+    id: 1,
+    name: "V-Neck T-Shirt",
+    price: 99,
+    description: "Хлопок 100%",
+    sizes: ["S", "M", "L"],
+    image: "/images/tshirt1.jpg",
+  },
+  {
+    id: 2,
+    name: "Basic Slim Fit T-Shirt",
+    price: 99,
+    description: "Классическая посадка",
+    sizes: ["S", "M", "L"],
+    image: "/images/tshirt2.jpg",
+  },
+  {
+    id: 3,
+    name: "Blurred Print T-Shirt",
+    price: 99,
+    description: "Принт",
+    sizes: ["S", "M", "L"],
+    image: "/images/tshirt3.jpg",
+  },
+  {
+    id: 4,
+    name: "Full Sleeve Zipper",
+    price: 99,
+    description: "Зипка",
+    sizes: ["S", "M", "L"],
+    image: "/images/tshirt4.jpg",
+  },
+  {
+    id: 5,
+    name: "Basic Heavy Weight T-Shirt",
+    price: 199,
+    description: "Плотный хлопок",
+    sizes: ["S", "M", "L"],
+    image: "/images/collection1.jpg",
+  },
+  {
+    id: 6,
+    name: "Soft Wash Straight Fit Jeans",
+    price: 199,
+    description: "Прямые джинсы",
+    sizes: ["28", "30", "32"],
+    image: "/images/collection2.jpg",
+  },
+  {
+    id: 7,
+    name: "Basic Heavy Weight T-Shirt",
+    price: 199,
+    description: "Плотный хлопок",
+    sizes: ["S", "M", "L"],
+    image: "/images/collection3.jpg",
+  },
+];
+
+export default products;
